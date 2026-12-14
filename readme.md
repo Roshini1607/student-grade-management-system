@@ -3,7 +3,7 @@
 - **Student Data Entry**: Add multiple students with roll numbers and marks
 - **Automatic Grade Calculation**: Calculates total, average, percentage, and letter grades
 - **Pass/Fail Status**: Automatically determines student status based on percentage
-- **Class Statistics**: 
+- **Class Statistics** : 
   - Total pass/fail count
   - Class average percentage
   - Highest and lowest scores
